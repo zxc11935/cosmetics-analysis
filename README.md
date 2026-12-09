@@ -4,7 +4,7 @@
 
 > ### 48시간 기다리고, 손님이 뺀 상품은 빼고, 다시 찾아온 손님은 따로 잰다.
 
-**[▶ Tableau 대시보드](https://public.tableau.com/app/profile/sungkwang.kim/viz/cartremindertiming/sheet0)** · **[Notion 분석 이야기](https://different-toad-63d.notion.site/4166cf1d30c38107a8e0e3515c61b2db)** · **[결과 보고서 (10분)](docs/01_결과_보고서.md)** · **[A/B 테스트 설계](docs/02_AB_테스트_설계.md)** · **[판단이 바뀐 기록](docs/03_판단이_바뀐_기록.md)**
+**[▶ Tableau 대시보드](https://public.tableau.com/app/profile/sungkwang.kim/viz/cartremindertiming/sheet0)** · **[Notion 분석 이야기]([https://different-toad-63d.notion.site/4166cf1d30c38107a8e0e3515c61b2db](https://different-toad-63d.notion.site/4316cf1d30c3817cbb60c09448517ac1))** · **[결과 보고서 (10분)](docs/01_결과_보고서.md)** · **[A/B 테스트 설계](docs/02_AB_테스트_설계.md)** · **[판단이 바뀐 기록](docs/03_판단이_바뀐_기록.md)**
 
 [![CRM 담당자용 결정 대시보드](https://public.tableau.com/static/images/ca/cartremindertiming/sheet0/1.png)](https://public.tableau.com/app/profile/sungkwang.kim/viz/cartremindertiming/sheet0)
 
